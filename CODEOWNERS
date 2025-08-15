@@ -1,1 +1,14 @@
-*  @smart-plant-controler/core
+# 기본값: 매칭 안 되는 파일은 core 팀이 오너
+*                                   @smart-plant-controler/core
+
+# ESP-IDF 주요 디렉터리/파일은 esp32 팀
+/main/                              @smart-plant-controler/esp32
+/components/                        @smart-plant-controler/esp32
+/include/                           @smart-plant-controler/esp32
+/sdkconfig                          @smart-plant-controler/esp32
+/CMakeLists.txt                     @smart-plant-controler/esp32
+/Makefile                           @smart-plant-controler/esp32
+
+# 문서/워크플로는 core
+/docs/                              @smart-plant-controler/core
+/.github/                           @smart-plant-controler/core
